@@ -1,0 +1,1 @@
+# TODO(dev-bootstrap step 1): 编排 pgvector/pgvector:pg17 容器与 pg_isready 健康检查

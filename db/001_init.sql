@@ -1,0 +1,3 @@
+-- TODO(database-design step 1): 幂等建表与外键级联
+-- TODO(database-design step 2): 补齐字符偏移、vector(1536) 与全文 STORED 生成列
+-- TODO(database-design step 3): 补齐租户复合索引、HNSW 与 GIN 索引
